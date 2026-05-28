@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>프로젝트</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eeeeee;
+  color: #222222;
+  font-family: "맑은 고딕", Arial, sans-serif;
+}
+
+/* 상단 메뉴 */
+header {
+  width: 100%;
+  padding: 25px 0;
+  background-color: #eeeeee;
+}
+
+.top-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 110px;
+}
+
+.top-menu li a {
+  text-decoration: none;
+  color: #222222;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.top-menu li a:hover {
+  background-color: #444444;
+  color: white;
+}
+
+/* 전체 페이지 영역 */
+section {
+  width: 90%;
+  max-width: 1200px;
+  min-height: 620px;
+  margin: 0 auto 25px;
+  padding: 25px;
+  background-color: #eeeeee;
+}
+
+/* 박스 공통 */
+.white-box {
+  background-color: white;
+  border: 3px solid #333333;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* 메인 페이지 */
+.main-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.photo-box {
+  height: 390px;
+  background-color: white;
+  border: 6px solid #333333;
+  border-radius: 14px;
+  box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.35);
+
+  background-image: url("profile.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo-box p,
+.project-photo-box p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333333;
+}
+
+.main-right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.intro-box {
+  min-height: 230px;
+}
+
+.career-box {
+  min-height: 130px;
+}
+
+.white-box h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+  color: #222222;
+}
+
+.white-box h3 {
+  margin-bottom: 12px;
+  font-size: 24px;
+  color: #555555;
+}
+
+.white-box p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.white-box ul {
+  padding-left: 25px;
+  line-height: 1.9;
+}
+
+/* 프로젝트 페이지 */
+.project-layout {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.project-text-box {
+  min-height: 420px;
+}
+
+.project-text-box h3 {
+  color: #555555;
+}
+
+.project-photo-box {
+  min-height: 420px;
+  background-color: white;
+  border: 6px solid #333333;
+  border-radius: 14px;
+  box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.35);
+
+  background-image: url("project.png");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 기술 페이지 */
+.skill-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.skill-box {
+  min-height: 420px;
+}
+
+/* HTML5/CSS3 span 색상 애니메이션 */
+.skill-box h3 span {
+  animation: colorChange 5s infinite;
+}
+
+@keyframes colorChange {
+  0% {
+    color: blue;
+  }
+
+  33% {
+    color: green;
+  }
+
+  66% {
+    color: red;
+  }
+
+  100% {
+    color: blue;
+  }
+}
+
+/* 하단 GSM */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  color: #222222;
+  font-size: 34px;
+  font-weight: bold;
+  padding: 15px 0 30px;
+}
+
+/* 화면 작을 때 */
+@media screen and (max-width: 900px) {
+  .top-menu {
+    gap: 30px;
+  }
+
+  .top-menu li a {
+    font-size: 22px;
+  }
+
+  .main-layout,
+  .project-layout,
+  .skill-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-box,
+  .project-photo-box {
+    min-height: 280px;
+  }
+}
+</style>
+<body>
+
+  <header>
+    <nav>
+      <ul class="top-menu">
+        <li><a href="index.html">메인</a></li>
+        <li><a href="project.html">프로젝트</a></li>
+        <li><a href="skill.html">기술</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <div class="project-layout">
+
+      <div class="white-box project-text-box">
+        <h2>프로젝트 1</h2>
+        <h3>게임 개발 프로젝트</h3>
+        <p>
+          게임에서 사용할 수 있는 간단한 맵을 바이브 코딩을 활용해 제작해보는 프로젝트입니다.
+          플레이어가 이동할 수 있는 구조와 공간 배치를 고민하며 게임 환경을 디자인하는 연습을
+          하고 있습니다. 단순히 디자인만 예쁜 맵을 만드는 것이 아니라 플레이 흐름과 분위기까지
+          고려하여 제작하는 것을 목표로 다양한 구조와 오브젝트를 활용하며 Unity 사용 능력과
+          AI 활용 능력 또한 기르고 있습니다.
+        </p>
+
+        <h2>프로젝트 2</h2>
+        <h3>포트폴리오 웹 페이지 제작</h3>
+        <p>
+          HTML5와 CSS3를 활용하여 자기소개, 프로젝트 목록, 기술 목록을 보여주는 개인 웹 페이지를
+          제작하는 프로젝트입니다. 시멘틱 태그를 사용하여 영역을 나누고, 메뉴 이동 기능과 hover
+          효과, 그림자 효과, 색상 애니메이션을 적용하면서 웹 페이지의 구조와 디자인 방식을
+          익히는 것을 목표로 하고 있습니다.
+        </p>
+      </div>
+
+      <div class="project-photo-box">
+        <p>사진</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    GSM
+  </footer>
+
+</body>
+</html>

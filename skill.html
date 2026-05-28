@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>기술</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eeeeee;
+  color: #222222;
+  font-family: "맑은 고딕", Arial, sans-serif;
+}
+
+/* 상단 메뉴 */
+header {
+  width: 100%;
+  padding: 25px 0;
+  background-color: #eeeeee;
+}
+
+.top-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 110px;
+}
+
+.top-menu li a {
+  text-decoration: none;
+  color: #222222;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.top-menu li a:hover {
+  background-color: #444444;
+  color: white;
+}
+
+/* 전체 페이지 영역 */
+section {
+  width: 90%;
+  max-width: 1200px;
+  min-height: 620px;
+  margin: 0 auto 25px;
+  padding: 25px;
+  background-color: #eeeeee;
+}
+
+/* 박스 공통 */
+.white-box {
+  background-color: white;
+  border: 3px solid #333333;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* 메인 페이지 */
+.main-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.photo-box {
+  height: 390px;
+  background-color: white;
+  border: 6px solid #333333;
+  border-radius: 14px;
+  box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.35);
+
+  background-image: url("profile.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo-box p,
+.project-photo-box p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333333;
+}
+
+.main-right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.intro-box {
+  min-height: 230px;
+}
+
+.career-box {
+  min-height: 130px;
+}
+
+.white-box h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+  color: #222222;
+}
+
+.white-box h3 {
+  margin-bottom: 12px;
+  font-size: 24px;
+  color: #555555;
+}
+
+.white-box p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.white-box ul {
+  padding-left: 25px;
+  line-height: 1.9;
+}
+
+/* 프로젝트 페이지 */
+.project-layout {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.project-text-box {
+  min-height: 420px;
+}
+
+.project-text-box h3 {
+  color: #555555;
+}
+
+.project-photo-box {
+  min-height: 420px;
+  background-color: white;
+  border: 6px solid #333333;
+  border-radius: 14px;
+  box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.35);
+
+  background-image: url("project.png");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 기술 페이지 */
+.skill-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.skill-box {
+  min-height: 420px;
+}
+
+/* HTML5/CSS3 span 색상 애니메이션 */
+.skill-box h3 span {
+  animation: colorChange 5s infinite;
+}
+
+@keyframes colorChange {
+  0% {
+    color: blue;
+  }
+
+  33% {
+    color: green;
+  }
+
+  66% {
+    color: red;
+  }
+
+  100% {
+    color: blue;
+  }
+}
+
+/* 하단 GSM */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  color: #222222;
+  font-size: 34px;
+  font-weight: bold;
+  padding: 15px 0 30px;
+}
+
+/* 화면 작을 때 */
+@media screen and (max-width: 900px) {
+  .top-menu {
+    gap: 30px;
+  }
+
+  .top-menu li a {
+    font-size: 22px;
+  }
+
+  .main-layout,
+  .project-layout,
+  .skill-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-box,
+  .project-photo-box {
+    min-height: 280px;
+  }
+}
+</style>
+<body>
+
+  <header>
+    <nav>
+      <ul class="top-menu">
+        <li><a href="index.html">메인</a></li>
+        <li><a href="project.html">프로젝트</a></li>
+        <li><a href="skill.html">기술</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <div class="skill-layout">
+
+      <div class="white-box skill-box">
+        <h2>기술 1</h2>
+        <h3><span>HTML5 / CSS3</span></h3>
+        <p>
+          시멘틱 태그를 이용해 웹 페이지 구조를 나누고 있으며, CSS를 활용해 색상과 애니메이션,
+          hover 효과 등을 구현하고 있습니다. 반응형 레이아웃과 다양한 디자인 요소들을 적용하며
+          더 보기 좋은 웹 페이지를 만드는 기술을 배우고 있고, 간단한 웹 페이지를 손쉽게 만드는
+          것이 목표입니다.
+        </p>
+      </div>
+
+      <div class="white-box skill-box">
+        <h2>기술 2</h2>
+        <h3>Git / GitHub</h3>
+        <p>
+          Git과 GitHub를 사용하여 프로젝트 버전을 관리하는 기술을 배우고 있습니다. Commit과 Push,
+          Pull 같은 기본 기능을 익히며 협업 과정에서 필요한 개발 흐름을 이해하고 있습니다.
+          앞으로 다양한 프로젝트를 진행하며 협업 능력과 버전 관리 능력을 함께 성장시키는 것이
+          목표입니다.
+        </p>
+      </div>
+
+      <div class="white-box skill-box">
+        <h2>기술 3</h2>
+        <h3>Unity Engine</h3>
+        <p>
+          Unity 엔진을 이용해 간단한 게임을 제작하는 기술을 공부하고 있습니다. 게임 오브젝트 배치와
+          이동 시스템 같은 기본적인 기능들을 배우고 있으며, Unity를 활용하여 직접 게임 세계를
+          구현하는 연습을 하고 있습니다. 기초 단계이지만 꾸준히 공부해 다양한 장르의 게임을
+          제작하는 것이 목표입니다.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    GSM
+  </footer>
+
+</body>
+</html>

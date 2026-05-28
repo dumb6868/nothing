@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eeeeee;
+  color: #222222;
+  font-family: "맑은 고딕", Arial, sans-serif;
+}
+
+/* 상단 메뉴 */
+header {
+  width: 100%;
+  padding: 25px 0;
+  background-color: #eeeeee;
+}
+
+.top-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 110px;
+}
+
+.top-menu li a {
+  text-decoration: none;
+  color: #222222;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.top-menu li a:hover {
+  background-color: #444444;
+  color: white;
+}
+
+/* 전체 페이지 영역 */
+section {
+  width: 90%;
+  max-width: 1200px;
+  min-height: 620px;
+  margin: 0 auto 25px;
+  padding: 25px;
+  background-color: #eeeeee;
+}
+
+/* 박스 공통 */
+.white-box {
+  background-color: white;
+  border: 3px solid #333333;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* 메인 페이지 */
+.main-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.photo-box {
+  height: 390px;
+  background-color: white;
+  border: 6px solid #333333;
+  border-radius: 14px;
+  box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.35);
+
+  background-image: url("profile.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo-box p,
+.project-photo-box p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333333;
+}
+
+.main-right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.intro-box {
+  min-height: 230px;
+}
+
+.career-box {
+  min-height: 130px;
+}
+
+.white-box h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+  color: #222222;
+}
+
+.white-box h3 {
+  margin-bottom: 12px;
+  font-size: 24px;
+  color: #555555;
+}
+
+.white-box p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.white-box ul {
+  padding-left: 25px;
+  line-height: 1.9;
+}
+
+/* 프로젝트 페이지 */
+.project-layout {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.project-text-box {
+  min-height: 420px;
+}
+
+.project-text-box h3 {
+  color: #555555;
+}
+
+.project-photo-box {
+  min-height: 420px;
+  background-color: white;
+  border: 6px solid #333333;
+  border-radius: 14px;
+  box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.35);
+
+  background-image: url("project.png");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 기술 페이지 */
+.skill-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.skill-box {
+  min-height: 420px;
+}
+
+/* HTML5/CSS3 span 색상 애니메이션 */
+.skill-box h3 span {
+  animation: colorChange 5s infinite;
+}
+
+@keyframes colorChange {
+  0% {
+    color: blue;
+  }
+
+  33% {
+    color: green;
+  }
+
+  66% {
+    color: red;
+  }
+
+  100% {
+    color: blue;
+  }
+}
+
+/* 하단 GSM */
+footer {
+  text-align: center;
+  background-color: #eeeeee;
+  color: #222222;
+  font-size: 34px;
+  font-weight: bold;
+  padding: 15px 0 30px;
+}
+
+/* 화면 작을 때 */
+@media screen and (max-width: 900px) {
+  .top-menu {
+    gap: 30px;
+  }
+
+  .top-menu li a {
+    font-size: 22px;
+  }
+
+  .main-layout,
+  .project-layout,
+  .skill-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-box,
+  .project-photo-box {
+    min-height: 280px;
+  }
+}
